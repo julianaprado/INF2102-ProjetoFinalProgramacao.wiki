@@ -1,4 +1,3 @@
-
 ## Descrição do Projeto
 Este projeto implementa um sistema para reconhecimento de tom de pele. Ele foi desenvolvido para identificar tons de pele em imagens com iluminação diferentes mas contando que seja possivel detectar um rosto, com foco em aplicações como recomendação de maquiagem.
 
