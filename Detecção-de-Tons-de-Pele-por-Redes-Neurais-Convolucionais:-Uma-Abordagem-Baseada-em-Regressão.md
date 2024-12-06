@@ -82,20 +82,20 @@ O professor Paulo quer gerar um modelo treinado de reconhecimento de tom de pele
   - Passo 1: Estando dentro do repositório.
   - Passo 2: Selecione o botao "Code".
   - Passo 3: Baixe o .zip.
-  - Passo 4: Extraia este arquivo .zip para dentro do seu computador. (Caso tenha dúvidas, siga este [manual](https://support.microsoft.com/pt-br/windows/compactar-e-descompactar-arquivos-f6dde0a7-0fec-8294-e1d3-703ed85e7ebc))
+  - Passo 4: Descompacte este arquivo .zip para dentro do seu computador. (Caso tenha dúvidas, siga este [manual](https://support.microsoft.com/pt-br/windows/compactar-e-descompactar-arquivos-f6dde0a7-0fec-8294-e1d3-703ed85e7ebc))
   
   #### Para Baixar o banco de dados utilizado no projeto faça:
   - Passo 1: Acesse este link [data.zip](https://drive.google.com/file/d/1RfgX7bfDt06fNO6TjDxcSEKvz_jFXw3z/view?usp=sharing) e baixe o zip.
-  - Passo 2: Extraia este arquivo .zip para dentro do seu computador. (Caso tenha dúvidas, siga este [manual](https://support.microsoft.com/pt-br/windows/compactar-e-descompactar-arquivos-f6dde0a7-0fec-8294-e1d3-703ed85e7ebc))
+  - Passo 2: Descompacte este arquivo .zip para dentro do seu computador. (Caso tenha dúvidas, siga este [manual](https://support.microsoft.com/pt-br/windows/compactar-e-descompactar-arquivos-f6dde0a7-0fec-8294-e1d3-703ed85e7ebc))
   - Passo 3: Após aberto, abra seu Google Drive e inclua a pasta *data* que foi extraida para dentro do seu drive, dentro da pasta My Drive (ou Meu Drive).
 
   #### Para rodar o projeto faça:
   - Passo 1: Acesse o [Google Colab](https://colab.research.google.com/).
-  - Passo 2: Caso o popup *open notebook* já esteja aberto ao acessar o site, aperte em *upload* na esquerda e faça upload do arquivo SkinDetection+FaceDetection.ipynb para o Colab.
+  - Passo 2: Caso não esteja logado com a mesma conta Google que utilizou para salvar a pasta *data*, faça login na conta. Em seguida, Caso o popup *open notebook* já esteja aberto ao acessar o site, aperte em *upload* na esquerda e faça upload do arquivo SkinDetection+FaceDetection.ipynb para o Colab.
   - OU Passo 2: Em File > Open Notebook, siga o Passo 2 anterior.
   - Passo 3: Com o Notebook SkinDetection+FaceDetection.ipynb aberto no Google Colab, vá em Runtime > Run All.
   - Passo 4: Ao chegar na celula *Connectting to Google Drive* que conecta o drive ao notebook, será pedido permissão para conectar o Google Drive. Para continuar, conecte a conta que possui a pasta *data* baixada no My Drive.
-  - Passo 5: Ao chegar na útlima celula do notebook chamada *Evaluation and Validation*, o código irá tentar acessar o modelo que está na salvo na pasta, é preciso mudar o nome para o útlimo modelo gerado. Siga o passo [Para visualizar os resultados](#para-visualizar-os-resultados)
+  - Passo 5: Ao chegar na útlima celula do notebook chamada *Evaluation and Validation*, o código irá tentar acessar o modelo que está salvo na pasta do código, é preciso mudar o nome para o útlimo modelo gerado. Siga o passo [Para visualizar os resultados](#para-visualizar-os-resultados)
 
   #### Para visualizar os resultados:
   - Passo 1: Após treinamento, o modelo é salvo dentro do seu Drive na pasta data > results > training > PASTA EM FORMATO: execution_AAAA_MM_DD_HH_MM_SS_PM ou AM (exemplo: execution_2024_12_02_23_39_20_PM).
@@ -112,3 +112,9 @@ O professor Paulo quer gerar um modelo treinado de reconhecimento de tom de pele
 
   Caso ao rodar tudo, chegue na útlima célula e quebre:
   - Então faça: [Para visualizar os resultados](#para-visualizar-os-resultados).
+
+  Caso demore muito:
+  - É normal, este código existe uma força computacional que caso seu Google Colab não seja pago, ele demorará algumas horas para rodar. É importante não deixar completamente a aba de lado pois o Colab pode entender como inatividade.
+
+  Caso queria rodar apenas uma célula:
+  - As celulas Pre-processing and Training e Evaluation and Validation precisam dos pacotes que estão nas celulas anteriores, é preciso rodar todas na ordem especifica de cima pra baixo começando com a Installing packages to Google Colab.
